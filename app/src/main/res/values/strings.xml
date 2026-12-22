@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">AnimeVerse</string>
+    <string name="tagline">YOUR ULTIMATE ANIME STORE</string>
+    <string name="promo_banner_text">Free Shipping on Orders Over $50 · Use Code: ANIME10 for 10% OFF!</string>
+    <string name="demo_catalog_notice">Demo catalog preview active until admin seeds live Firestore items.</string>
+    <string name="demo_checkout_notice">Demo Checkout — No real payment is charged and no card details are stored.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_series">Series</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_wishlist">Wishlist</string>
+    <string name="nav_cart">Cart</string>
+    <string name="nav_account">Account</string>
+    <string name="cd_brand_logo">AnimeVerse emblem logo</string>
+    <string name="cd_hero_banner">AnimeVerse futuristic skyline collector banner</string>
+    <string name="cd_toggle_theme">Toggle dark and light theme</string>
+    <string name="cd_search">Search catalog</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_add_wishlist">Add to wishlist</string>
+    <string name="cd_remove_wishlist">Remove from wishlist</string>
+    <string name="cd_add_cart">Add to cart</string>
+    <string name="cd_zoom_image">Zoom product image</string>
+</resources>
